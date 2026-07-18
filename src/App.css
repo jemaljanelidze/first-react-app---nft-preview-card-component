@@ -1,0 +1,13 @@
+.card {
+  width: 32.7rem;
+  padding: 2.4rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 2.5rem 5rem 0 rgba(0, 0, 0, 0.1);
+  background-color: var(--color-neutral-bg-card);
+}
+
+@media (min-width: 1440px) {
+  .card {
+    width: 35rem;
+  }
+}

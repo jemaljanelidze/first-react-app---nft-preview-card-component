@@ -1,0 +1,28 @@
+.card__creator {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  font-size: 1.5rem;
+}
+
+.card__creator img {
+  width: 3.3rem;
+  border: 1px solid var(--color-neutral-white);
+  border-radius: 50%;
+}
+
+.card__creator span {
+  color: var(--color-primary-soft-blue);
+}
+
+span.card__creator--name {
+  margin-left: 0.5rem;
+  color: var(--color-neutral-white);
+}
+
+@media (min-width: 1440px) {
+  .card__creator {
+    margin-bottom: 0.8rem;
+    font-size: 1.6rem;
+  }
+}
