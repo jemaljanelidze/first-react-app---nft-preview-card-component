@@ -9,15 +9,29 @@
   width: 3.3rem;
   border: 1px solid var(--color-neutral-white);
   border-radius: 50%;
+  transition: all 0.3s;
+}
+
+.card__creator img:hover {
+  border-color: var(--color-primary-cyan);
+  box-shadow: 0 0 1rem 0 var(--color-primary-cyan);
+  transform: rotate(20deg) scale(1.1);
+  cursor: pointer;
 }
 
 .card__creator span {
   color: var(--color-primary-soft-blue);
 }
 
-span.card__creator--name {
+.card__creator--name {
   margin-left: 0.5rem;
   color: var(--color-neutral-white);
+  transition: all 0.3s;
+}
+
+.card__creator--name:hover {
+  color: var(--color-primary-cyan);
+  cursor: pointer;
 }
 
 @media (min-width: 1440px) {

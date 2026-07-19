@@ -6,7 +6,10 @@ export default function CardCreator() {
     <div className="card__creator">
       <img src={avatarImage} alt="Avatar" />
       <span>
-        Creation of <span className="card__creator--name">Jules Wyvern</span>
+        Creation of
+        <a className="card__creator--name" href="#">
+          Jules Wyvern
+        </a>
       </span>
     </div>
   );

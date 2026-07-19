@@ -1,8 +1,32 @@
 .card__body h1 {
+  display: inline-block;
   margin-bottom: 1.2rem;
   font-size: 2.2rem;
   font-weight: 600;
   color: var(--color-neutral-white);
+  transition: all 0.3s;
+}
+
+.card__body h1:hover {
+  color: var(--color-primary-cyan);
+  cursor: pointer;
+}
+
+.card__body h1::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 1px;
+  margin-top: 2px;
+  background-color: var(--color-primary-cyan);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s ease-in-out;
+}
+
+.card__body h1:hover::after {
+  transform-origin: left;
+  transform: scaleX(1);
 }
 
 .card__body p {
